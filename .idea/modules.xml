@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Generics.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Generics.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Generics.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Generics.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java Complete Guide.iml" filepath="$PROJECT_DIR$/.idea/Java Complete Guide.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coreJava.iml" filepath="$PROJECT_DIR$/coreJava.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/coreJava.main.iml" filepath="$PROJECT_DIR$/.idea/modules/coreJava.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/coreJava.test.iml" filepath="$PROJECT_DIR$/.idea/modules/coreJava.test.iml" />
+    </modules>
+  </component>
+</project>

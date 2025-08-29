@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/Generics" />
+        <option name="gradleHome" value="$USER_HOME$/Downloads/gradle-8.14.3" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/Generics" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/coreJava" />
+        <option name="gradleHome" value="$USER_HOME$/Downloads/gradle-8.14.3" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/coreJava" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

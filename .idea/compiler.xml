@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="coreJava" target="21" />
+      <module name="coreJava.main" target="21" />
+      <module name="coreJava.test" target="21" />
+      <module name="Generics" target="21" />
+      <module name="Generics.main" target="21" />
+      <module name="Generics.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
