@@ -5,13 +5,22 @@ public class GenericsExample{
     public static void main(String[] args){
         AlmondBox ab= new AlmondBox(5);
         ab.add(new Almond("Bharatheeya Almond"));
-        System.out.println(ab.get(0));
+       // System.out.println(ab.get(0));
+
+        genericBox<Almond> gba= new genericBox<>(5);
+        gba.add(new Almond("Andhra Badham"));
+        gba.add(new Almond("Kakinada Almond"));
+        System.out.println(gba.get(1));
     }
 }
 class Almond{
     String name;
     public Almond(String name){
         this.name=name;
+    }
+    @Override
+    public String toString() {
+        return "Almond: " + name; // Return the string you want to print
     }
 }
 class Cashew {
@@ -51,6 +60,7 @@ class Box{
         dfs[index]=ob;
         index++;
     }
+
     public Object get(int i){
         return dfs[i];
     }
@@ -69,3 +79,20 @@ class Box{
 // SO WE CAME TO KNOW WHY WE NEED THEM.....
 
 // now, WHAT ARE THEY AND HOW TO USE THEM AND HOW THEY WORK??
+
+class genericBox<T>{
+    T[] dfs;
+    int index;
+
+    public genericBox(int size){
+        dfs= (T[])new Object[size];
+        index=0;
+    }
+    public void add(T t){
+        dfs[index]=t;
+        index++;
+    }
+    public Object get(int i){
+        return dfs[i];
+    }
+}
