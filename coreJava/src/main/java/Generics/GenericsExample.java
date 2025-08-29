@@ -10,8 +10,43 @@ public class GenericsExample{
         genericBox<Almond> gba= new genericBox<>(5);
         gba.add(new Almond("Andhra Badham"));
         gba.add(new Almond("Kakinada Almond"));
-        System.out.println(gba.get(1));
+        //System.out.println(gba.get(1));
+        swap(1,5);
+        swap(true, false);
+        swap("Manohar", "Sai");
     }
+//    public static void swap(int i, int j){
+//        System.out.println("Before swapping "+i+" "+j);
+//        int temp=i;
+//        i=j;
+//        j=temp;
+//        System.out.println("After swapping i="+i+" and j="+j);
+//    }
+    // i wanna swap strings so let overload swap
+//    public static void swap(String i, String j){
+//        System.out.println("Before swapping "+i+" "+j);
+//        String temp=i;
+//        i=j;
+//        j=temp;
+//        System.out.println("After swapping "+i+" "+j);
+//    }
+    // what if i have more type that i wanna swap like all primitive, okay can create, what if i wanna swap
+    //objects of different class types, say there are 20 of such, should i create 20 classes? with same logic?
+    // we are duplicating code right? how about we use generics here?
+    // lets try that out.
+
+// you should mention generic type before return type(then where will we put the return type?)
+    //mention the type wherever it is used
+    public static <T> void swap(T i, T j){
+        System.out.println("Before swapping "+i+" "+j);
+        T temp=i;
+        i=j;
+        j=temp;
+        System.out.println("After swapping i="+i+" and j="+j);
+    }
+
+
+
 }
 class Almond{
     String name;
@@ -96,3 +131,7 @@ class genericBox<T>{
         return dfs[i];
     }
 }
+
+// and that is how we use generics... the T will act as placeholder there thats it.
+// we can also apply dis to methods as well to get rid of code duplication.
+
